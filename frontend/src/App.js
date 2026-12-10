@@ -57,7 +57,7 @@ function App() {
       const backendMessage = requestError.response?.data?.error;
       setError(backendMessage
         ? `${backendMessage}`
-        : "We couldn't connect to the backend. Make sure Flask is running on port 5000.");
+        : "We couldn't connect to the backend. Make sure the Node.js server is running on port 5000.");
     } finally {
       setLoading(false);
     }

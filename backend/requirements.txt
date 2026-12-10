@@ -1,6 +1,0 @@
-Flask
-flask-cors
-google-genai
-youtube-transcript-api
-PyMuPDF
-python-dotenv

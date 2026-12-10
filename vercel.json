@@ -5,8 +5,8 @@
     { "source": "/api/(.*)", "destination": "/api/index" }
   ],
   "functions": {
-    "api/*.py": {
-      "runtime": "python3.12",
+    "api/*.js": {
+      "runtime": "nodejs20.x",
       "maxDuration": 60
     }
   }
