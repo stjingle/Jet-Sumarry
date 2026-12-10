@@ -1,0 +1,12 @@
+**/.env
+.env
+.env.*
+!frontend/.env.development
+.vercel/
+__pycache__/
+*.pyc
+venv/
+env/
+frontend/build/
+frontend/node_modules/
+.git-frontend-backup/
